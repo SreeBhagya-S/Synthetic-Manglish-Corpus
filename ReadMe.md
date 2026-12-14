@@ -42,6 +42,54 @@ git config --global push.default simple
 git push
 #while entering password, give your Personal Access Token on GitHub
 
+
+# Dataset Licence
+
+## Synthetic Malayalam-English Code-Mixed Corpus
+
+The authors' contributions to the synthetic corpus are
+licensed under the Creative Commons Attribution-
+NonCommercial-ShareAlike 4.0 International
+(CC BY-NC-SA 4.0) licence.
+
+## Original Data Source
+
+Datafiniti – Consumer Reviews of Amazon Products
+
+https://www.kaggle.com/datasets/datafiniti/consumer-reviews-of-amazon-products
+
+Original dataset licence: CC BY-NC-SA 4.0
+
+## Modifications
+
+The original English reviews were processed through
+machine translation, bilingual lexical alignment,
+named entity recognition, grammatical category-based
+substitution and transliteration to generate synthetic
+Malayalam-English code-mixed reviews.
+
+## Terms of Use
+
+Users may share and adapt the licensed material under
+the following conditions:
+
+- Attribution: Appropriate credit must be provided.
+- NonCommercial: The material may not be used for
+  commercial purposes under this licence.
+- ShareAlike: Adaptations must be distributed under
+  the same or a compatible licence.
+- Changes must be indicated.
+
+Third-party content remains subject to its applicable
+rights and permissions.
+
+This licence applies to the dataset and does not
+automatically apply to the software or source code.
+
+## Full Licence
+
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
 To Create Personal Access Token on GitHub
 
 From your GitHub account, go to Settings => Developer Settings => Personal Access Token => Generate New Token (Give your password) => Fillup the form ( Check all requirements) => click Generate token => Copy the generated Token, it will be something like ghp_sFhFsSHhTzMDreGRLjmks4Tzuzgthdvfsrta.
