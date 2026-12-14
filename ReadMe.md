@@ -42,7 +42,26 @@ git config --global push.default simple
 git push
 #while entering password, give your Personal Access Token on GitHub
 
+## Historical Software Environment
 
+The following versions were recovered from the archived
+execution outputs of the original implementation notebooks.
+
+| Software | Version |
+|----------|---------|
+| Python | 3.7 (environment path) |
+| googletrans | 3.1.0a0 |
+| indic-nlp-library | 0.81 |
+| transformers | 4.24.0 |
+| spacy | 3.4.3 |
+| en_core_web_lg | 3.4.1 |
+| indic-transliteration | 2.3.40 |
+| huggingface-hub | 0.11.0 |
+| tokenizers | 0.13.2 |
+
+These versions document the historical implementation
+environment. Complete dependency information was not
+preserved for all experimental stages.
 # Dataset Licence
 
 ## Synthetic Malayalam-English Code-Mixed Corpus
